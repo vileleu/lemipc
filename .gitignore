@@ -1,0 +1,8 @@
+.vscode
+objects
+dependencies
+compile_commands.json
+lemipc
+*.o
+*.d
+*.a
