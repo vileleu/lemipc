@@ -6,7 +6,7 @@
 /*   By: vileleu <vileleu@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2019/10/27 15:52:19 by vileleu           #+#    #+#             */
-/*   Updated: 2026/06/22 10:26:40 by vileleu          ###   ########.fr       */
+/*   Updated: 2026/06/22 14:07:12 by vileleu          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -69,9 +69,12 @@ void			ft_putchar(char c);
 void			ft_putchar_fd(char c, int fd);
 void			ft_putstr(char *s);
 void			ft_putstr_fd(char *s, int fd);
-void			ft_putendl_fd(char *s, int fd);
 void			ft_putnbr(int n);
 void			ft_putnbr_fd(int n, int fd);
+void			ft_putsize(size_t size);
+void			ft_putsize_fd(size_t size, int fd);
+void			ft_puthex(unsigned long hex);
+void			ft_puthex_fd(unsigned long hex, int fd);
 
 /*
 **FONCTIONS GESTION DE CHAINES

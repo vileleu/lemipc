@@ -6,7 +6,7 @@
 #    By: vileleu <vileleu@student.42.fr>            +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2025/07/17 13:36:31 by vileleu           #+#    #+#              #
-#    Updated: 2026/06/22 10:45:31 by vileleu          ###   ########.fr        #
+#    Updated: 2026/06/22 16:07:26 by vileleu          ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -27,7 +27,9 @@ DIR_LIBS	= libraries
 NAME_LIBFT	= libft
 DIR_LIBFT	= $(DIR_LIBS)/$(NAME_LIBFT)
 
-SRCS		=	main.c
+SRCS		=	main.c \
+				shm/shm.c \
+				error/error.c
 
 INCS		= -I$(DIR_INCS) -I$(DIR_LIBFT)/$(DIR_INCS)
 OBJS 		= $(patsubst %.c,$(DIR_OBJS)/%.o,$(SRCS))

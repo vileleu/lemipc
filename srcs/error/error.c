@@ -1,20 +1,28 @@
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                        :::      ::::::::   */
-/*   ft_putendl_fd.c                                    :+:      :+:    :+:   */
+/*   error.c                                            :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
 /*   By: vileleu <vileleu@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2019/10/10 12:01:23 by vileleu           #+#    #+#             */
-/*   Updated: 2026/06/22 10:26:51 by vileleu          ###   ########.fr       */
+/*   Created: 2026/06/22 10:58:54 by vileleu           #+#    #+#             */
+/*   Updated: 2026/06/22 15:59:50 by vileleu          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "libft.h"
+#include <lemipc.h>
 
-void	ft_putendl_fd(char *s, int fd) {
-	if (!s)
-		return ;
-	write(fd, s, ft_strlen(s));
-	write(fd, "\n", 1);
+int    print_error(char *msg) {
+    ft_putstr_fd("ERROR: ", 2);
+    if (errno) {
+        ft_putstr_fd(msg, 2);
+        ft_putstr_fd(": ", 2);
+        ft_putstr_fd(strerror(errno), 2);
+    }
+    else if (msg)
+        ft_putstr_fd(msg, 2);
+    else
+        ft_putstr_fd("no informations", 2);
+    ft_putstr_fd("\n", 2);
+    return FAILURE;
 }

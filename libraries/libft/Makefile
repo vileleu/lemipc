@@ -6,7 +6,7 @@
 #    By: vileleu <vileleu@student.42.fr>            +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2020/09/20 18:11:41 by vileleu           #+#    #+#              #
-#    Updated: 2026/06/22 10:31:12 by vileleu          ###   ########.fr        #
+#    Updated: 2026/06/22 14:01:25 by vileleu          ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -30,8 +30,9 @@ SRCS		= 	ft_atoi.c ft_bzero.c ft_calloc.c \
 				ft_itoa.c ft_memccpy.c ft_memchr.c \
 				ft_memcmp.c ft_memcpy.c ft_memmove.c \
 				ft_memset.c ft_power.c \
-				ft_putchar.c ft_putendl_fd.c \
-				ft_putnbr.c ft_putstr.c \
+				ft_putchar.c ft_putstr.c \
+				ft_putnbr.c ft_putsize.c \
+				ft_puthex.c \
 				ft_split.c ft_strchr.c ft_strcmp.c \
 				ft_strdup.c ft_strjoin.c \
 				ft_strlcat.c ft_strlcpy.c ft_strlen.c \

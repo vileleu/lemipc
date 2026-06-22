@@ -6,7 +6,7 @@
 /*   By: vileleu <vileleu@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2019/10/09 11:38:50 by vileleu           #+#    #+#             */
-/*   Updated: 2026/06/22 10:28:43 by vileleu          ###   ########.fr       */
+/*   Updated: 2026/06/22 14:06:46 by vileleu          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -28,12 +28,10 @@ char	*ft_strjoin(char const *s1, char const *s2) {
 	return (strj);
 }
 
-char	*ft_strjoin_sp(char const *s1, char const *s2, char sp)
-{
+char	*ft_strjoin_sp(char const *s1, char const *s2, char sp) {
 	char			*strj;
 	unsigned int	len1;
 	unsigned int	len2;
-
 	if (s1 == NULL || s2 == NULL)
 		return (NULL);
 	len1 = ft_strlen(s1);
